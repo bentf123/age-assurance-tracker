@@ -3,11 +3,11 @@
   "title": "Age Assurance Policy Tracker",
   "status": "Draft (not for citation)",
   "compiled": "OxCTP",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "OxCART Google Sheet",
-  "nRegimes": 196,
+  "nRegimes": 197,
   "nVariables": 66,
-  "nCodedCells": 3970
+  "nCodedCells": 3976
  },
  "categories": [
   "Overview",
@@ -2481,7 +2481,7 @@
     "Point of assurance": "Platform",
     "Liability allocation": "Platform",
     "Safe Harbour": "Not applicable",
-    "Result Type": "Not specified",
+    "Result Type": "Full Identity",
     "Result Minimization": "Yes",
     "Government-issued Signal": "Yes",
     "Underlying ID Requirement": "Yes",
@@ -2732,7 +2732,7 @@
     "Point of assurance": "Platform, Device OS, App Store",
     "Liability allocation": "Platform, Device OS, App Store",
     "Safe Harbour": "No",
-    "Result Type": "Not specified",
+    "Result Type": "Full Identity",
     "Result Minimization": "No",
     "Government-issued Signal": "Yes",
     "Underlying ID Requirement": "No",
@@ -2818,7 +2818,7 @@
     "Point of assurance": "Platform",
     "Liability allocation": "Platform",
     "Safe Harbour": "Not applicable",
-    "Result Type": "Not specified",
+    "Result Type": "Full Identity",
     "Result Minimization": "No",
     "Government-issued Signal": "Not specified",
     "Underlying ID Requirement": "Yes",
@@ -9120,7 +9120,7 @@
     "Point of assurance": "Platform",
     "Liability allocation": "Platform",
     "Safe Harbour": "Not applicable",
-    "Result Type": "Not specified",
+    "Result Type": "Full Identity",
     "Result Minimization": "No",
     "Government-issued Signal": "Not specified",
     "Underlying ID Requirement": "No",
@@ -12041,7 +12041,7 @@
     "Point of assurance": "Platform",
     "Liability allocation": "Platform",
     "Safe Harbour": "No",
-    "Result Type": "Not specified",
+    "Result Type": "Full Identity",
     "Result Minimization": "Yes",
     "Government-issued Signal": "Yes",
     "Underlying ID Requirement": "No",
@@ -13369,7 +13369,7 @@
    "values": {
     "Name": "Act 440 (2023)",
     "Country": "United States (Louisiana)",
-    "Link": "https://legiscan.com/LA/text/HB142/id/2597079/Louisiana-2022-HB142-Chaptered.pdf",
+    "Link": "https://legis.la.gov/legis/ViewDocument.aspx?d=1333439",
     "Status": "In Force",
     "Originator": "Legislature",
     "Primary Type": "Digital services restriction",
@@ -13436,7 +13436,7 @@
    },
    "sources": {
     "Link": [
-     "https://legiscan.com/LA/text/HB142/id/2597079/Louisiana-2022-HB142-Chaptered.pdf"
+     "https://legis.la.gov/legis/ViewDocument.aspx?d=1333439"
     ]
    }
   },
@@ -18959,6 +18959,89 @@
    "sources": {
     "Link": [
      "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0191"
+    ]
+   }
+  },
+  {
+   "id": "united-states-louisiana-act-440-2022",
+   "row": 204,
+   "name": "Act 440 (2022)",
+   "country": "United States (Louisiana)",
+   "iso": "us",
+   "base": "United States",
+   "region": "North America",
+   "subnational": "Louisiana",
+   "values": {
+    "Name": "Act 440 (2022)",
+    "Country": "United States (Louisiana)",
+    "Link": "https://legis.la.gov/legis/ViewDocument.aspx?d=1289498",
+    "Status": "In Force",
+    "Originator": "Legislature",
+    "Primary Type": "Mature content ban",
+    "Duty Standard": null,
+    "Guidance requirements": null,
+    "Guidance Links": null,
+    "Date Enacted": null,
+    "First Date of Effect": null,
+    "Jurisdiction": null,
+    "Extraterritorial claim": null,
+    "Coverage Basis": null,
+    "Proportionality": null,
+    "Covered Platforms": null,
+    "Coverage Exceptions": null,
+    "Coverage Off-Ramp": null,
+    "Coverage Off-Ramp Requirements": null,
+    "AI Provision": null,
+    "Technological Specificity": null,
+    "Assurance Type": null,
+    "Primary age threshold": null,
+    "Secondary age threshold(s)": null,
+    "Threshold type": null,
+    "Assurance Standards": null,
+    "Standard body": null,
+    "Age Unknown treatment": null,
+    "Guest Accounts Allowed": null,
+    "Reusable Age Credential": null,
+    "Assurance trigger": null,
+    "Reverification": null,
+    "Reverification interval": null,
+    "Point of assurance": null,
+    "Liability allocation": null,
+    "Safe Harbour": null,
+    "Result Type": null,
+    "Result Minimization": null,
+    "Government-issued Signal": null,
+    "Underlying ID Requirement": null,
+    "Third party-issued Signal": null,
+    "Biometric Signal": null,
+    "Digital Credential Signal": null,
+    "Digital Service Signal": null,
+    "Multiple Signals": null,
+    "Excluded Signal": null,
+    "Confidence": null,
+    "Liveness Check": null,
+    "Face Age Estimation": null,
+    "Estimation Buffer": null,
+    "Estimation Accuracy Requirement": null,
+    "Bases for Inference": null,
+    "Privacy Guidelines": null,
+    "Anonymity Requirements": null,
+    "Data Protection Requirement": null,
+    "Appeal Process": null,
+    "Zero-Knowledge Requirement": null,
+    "Security Guidelines": null,
+    "Breach Notification": null,
+    "Third-Party Accredidation": null,
+    "Data Retention Limit": null,
+    "Enforcement Body": null,
+    "Private Right of Action": null,
+    "Evidence of Enforcement": null,
+    "Litigation": null,
+    "Penalty Types": null
+   },
+   "sources": {
+    "Link": [
+     "https://legis.la.gov/legis/ViewDocument.aspx?d=1289498"
     ]
    }
   }
